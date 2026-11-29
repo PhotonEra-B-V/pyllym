@@ -32,8 +32,7 @@ updates:
           - "pytest*"
           - "aioresponses"
 
-  # GitHub Actions workflows. No workflows exist yet, so this is a no-op until
-  # one is added under .github/workflows/ — then it keeps action pins current.
+  # GitHub Actions workflows under .github/workflows/ — keeps action pins current.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
