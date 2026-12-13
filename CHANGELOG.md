@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- **Qwen4 family in the model registry (models.dev, 2026-12-06).**
+  - OpenRouter: `qwen/qwen4-35b-a3b` (released 2026-12-04), alongside the
+    existing `qwen/qwen4-max`.
+  - Qwen (DashScope, direct): `qwen4-max` and `qwen4-35b-a3b`, the first
+    registry entries for the `qwen` provider, so direct calls get real
+    pricing, limits and capabilities instead of assumed defaults.
+
+### Changed
+
+- **Inkling 2 on OpenRouter resynced with models.dev (2026-12-06).**
+  `thinkingmachines/inkling-2-mini` is repriced to $0.06/$0.24 (cache read
+  $0.012) and `thinkingmachines/inkling-2-small` to $0.15/$0.50, with its
+  output limit corrected from 943,718 to 262,144 tokens. Both now record the
+  `reasoning_content` interleaved-reasoning field.
+
 ## 1.16.1 (2026-11-24)
 
 ### Added
